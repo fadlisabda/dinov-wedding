@@ -19,6 +19,8 @@ body {
   background-image: url(img/bg-prewed.jpg);
   z-index: -1;
   filter: grayscale();
+  background-size: cover;
+  background-position: center;
 }
 
 .hero {
