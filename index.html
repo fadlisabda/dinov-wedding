@@ -24,7 +24,7 @@
         <h1>Di & Nov</h1>
         <p>Akan melangsungkan resepsi pernikahan dalam:</p>
         <div class="simply-countdown"></div>
-        <a href="#undangan" class="btn btn-lg mt-4">Lihat Udangan</a>
+        <a href="#home" class="btn btn-lg mt-4">Lihat Udangan</a>
       </main>
     </section>
     <nav class="navbar navbar-expand-md bg-transparent sticky-top mynavbar">
@@ -154,7 +154,118 @@
       </div>
     </section>
 
+    <section id="story" class="story">
+      <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>Bagaimana Cinta Kami Bersemi</span>
+          <h2>Cerita Kami</h2>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro, similique non soluta nulla asperiores
+            voluptatem.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <ul class="timeline">
+            <li>
+              <div class="timeline-image" style="background-image: url(img/sman23.jpg);"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Pertama Bertemu</h3>
+                  <span>1 Juni 2000</span>
+                </div>
+                <div class="timeline-body">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos, modi autem? Commodi autem quo quia?
+                  </p>
+                </div>
+              </div>
+              </li>
+            <li class="timeline-inverted">
+              <div class="timeline-image" style="background-image: url(https://picsum.photos/300/300);"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Mulai Serius</h3>
+                  <span>1 Januari 2005</span>
+                </div>
+                <div class="timeline-body">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto enim eaque obcaecati odit
+                    itaque explicabo quisquam quos at.
+                  </p>
+                </div>
+              </div>
+
+            </li>
+            <li>
+              <div class="timeline-image" style="background-image: url(https://picsum.photos/301/301);"></div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h3>Tunangan</h3>
+                  <span>7 November 2009</span>
+                </div>
+                <div class="timeline-body">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, deleniti distinctio. Esse quas sit
+                  explicabo corporis magni qui expedita a.
+                </div>
+              </div>
+            </li>
+              </ul>
+              </div>
+              </div>
+    </section>
+
+     <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-10 text-center">
+          <span>Memori Kisah Kami</span>
+          <h2>Galeri Foto</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, itaque?</p>
+        </div>
+      </div>
+
+      <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2 row-cols-1 justify-content-center">
+        <div class="col mt-3">
+          <a href="img/gallery/1.png" data-toggle="lightbox" data-caption="Di & Nov 1" data-gallery="mygallery">
+            <img src="img/gallery/thumbnail/1.png" alt="Di & Nov 1" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="https://picsum.photos/id/300/1200/768" data-toggle="lightbox" data-caption="Di & Nov 2"
+            data-gallery="mygallery">
+            <img src="https://picsum.photos/id/300/300/400" alt="Di & Nov 2" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="https://picsum.photos/id/301/1200/768" data-toggle="lightbox" data-caption="Di & Nov 3"
+            data-gallery="mygallery">
+            <img src="https://picsum.photos/id/301/300/400" alt="Di & Nov 3" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="https://picsum.photos/id/302/1200/768" data-toggle="lightbox" data-caption="Di & Nov 4"
+            data-gallery="mygallery">
+            <img src="https://picsum.photos/id/302/300/400" alt="Di & Nov 4" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="https://picsum.photos/id/304/1200/768" data-toggle="lightbox" data-caption="Di & Nov 5"
+            data-gallery="mygallery">
+            <img src="https://picsum.photos/id/304/300/400" alt="Di & Nov 5" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+        <div class="col mt-3">
+          <a href="https://picsum.photos/id/305/1200/768" data-toggle="lightbox" data-caption="Di & Nov 6"
+            data-gallery="mygallery">
+            <img src="https://picsum.photos/id/305/300/400" alt="Di & Nov 6" class="img-fluid w-100 rounded">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.3/dist/index.bundle.min.js"></script>
 
     <script>
       simplyCountdown(".simply-countdown", {
@@ -162,6 +273,18 @@
         month: 1,
         day: 1,
         hours: 8,
+      });
+    </script>
+
+    <script>
+      const offcanvas = document.querySelector(".offcanvas");
+      const stickyTop = document.querySelector(".sticky-top");
+      offcanvas.addEventListener("show.bs.offcanvas", function () {
+        stickyTop.style.overflow = "visible";
+      });
+
+      offcanvas.addEventListener("hidden.bs.offcanvas", function () {
+        stickyTop.style.overflow = "hidden";
       });
     </script>
   </body>
